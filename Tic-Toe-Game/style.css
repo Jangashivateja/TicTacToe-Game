@@ -1,0 +1,77 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    background: linear-gradient(to right, #667eea, #764ba2);
+    color: #fff;
+    margin: 0;
+    padding: 20px;
+  }
+  
+  h1 {
+    margin-top: 10px;
+    font-size: 3rem;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px #000;
+  }
+  
+  #game {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    gap: 10px;
+    justify-content: center;
+    margin: 30px auto;
+  }
+  
+  .cell {
+    width: 100px;
+    height: 100px;
+    background: #ffffffcc;
+    border-radius: 10px;
+    border: 2px solid #444;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+  }
+  
+  .cell:hover {
+    background: #eee;
+    transform: scale(1.05);
+  }
+  
+  .cell.x {
+    color: #ff4b5c; /* Red for X */
+  }
+  
+  .cell.o {
+    color: #4bcffa; /* Blue for O */
+  }
+  
+  .cell.win {
+    background: #6eff6e !important; /* Green for winning cells */
+  }
+  
+  #status {
+    font-size: 1.5rem;
+    margin: 20px 0;
+    text-shadow: 1px 1px 3px #000;
+  }
+  
+  button {
+    padding: 12px 24px;
+    font-size: 1rem;
+    background: #ffcc00;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  
+  button:hover {
+    background: #ff9900;
+  }
+  
